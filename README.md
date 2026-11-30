@@ -2,7 +2,9 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MadeInHeaven9/MadeInHeaven9/refs/heads/main/banner.gif" width="100%" alt="Banner"/>
+<p align="center">
+  <img src="./banner1" width="100%" alt="Header"/>
+</p>
 
 <br>
 
