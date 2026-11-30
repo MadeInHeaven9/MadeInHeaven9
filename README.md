@@ -12,7 +12,7 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=14&pause=15000&color=A1A1AA&center=true&vCenter=true&width=800&height=35&lines=JAVA+BACKEND+DEVELOPER"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=14&pause=15000&color=A1A1AA&center=true&vCenter=true&width=800&height=35&lines=JAVA+BACKEND+DEVELOPER+%C2%B7+SOFTWARE+ENGINEERING"/>
 
 <br>
 
@@ -38,15 +38,22 @@
 
 <div align="center">
 
-**Java Backend Developer**
+**Java Backend Developer · Software Engineering**
 
 Based in Tbilisi, Georgia.
 
-Focused on backend engineering, relational databases  
-and software architecture.
+I've been studying Java and exploring software development
+for approximately three years.
 
-Building reliable systems and continuously exploring  
-the deeper layers of software development.
+My academic background is in Software Engineering
+at Georgian Technical University.
+
+I'm driven by curiosity and a desire to understand
+how things work beneath the surface.
+
+Rather than limiting myself to a single field,
+I enjoy exploring different areas of software engineering,
+experimenting with technologies and solving complex problems.
 
 <br>
 
@@ -68,9 +75,42 @@ the deeper layers of software development.
 
 <div align="center">
 
-<code>DESIGN</code> &nbsp;·&nbsp; <code>DEVELOPMENT</code> &nbsp;·&nbsp; <code>DEPLOYMENT</code>
+<code>EXPLORE</code> &nbsp;·&nbsp; <code>UNDERSTAND</code> &nbsp;·&nbsp; <code>CREATE</code>
 
 <br><br>
+
+<h4 align="center">BACKEND ENGINEERING</h4>
+
+Java applications, REST APIs, business logic,
+multithreading and server-side development.
+
+<h4 align="center">SOFTWARE ARCHITECTURE</h4>
+
+Design patterns, distributed systems,
+microservices and scalable architectures.
+
+<h4 align="center">DATABASE SYSTEMS</h4>
+
+Relational databases, data modelling,
+query optimisation and persistent storage.
+
+<h4 align="center">DEVOPS &amp; INFRASTRUCTURE</h4>
+
+Containerisation, Linux environments,
+CI/CD pipelines and deployment automation.
+
+<h4 align="center">APPLICATION SECURITY</h4>
+
+Authentication, authorisation,
+secure communication and application protection.
+
+<br><br>
+
+<i>Always exploring. Never standing still.</i>
+
+<br><br>
+
+</div>
 
 <h4>BACKEND ENGINEERING</h4>
 
@@ -98,7 +138,7 @@ and software deployment workflows.
 <h3 align="center">03 / TECHNOLOGY &amp; TOOLING</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=12&pause=15000&color=A1A1AA&center=true&vCenter=true&width=800&height=30&lines=CODE+%C2%B7+SYSTEMS+%C2%B7+STRUCTURE"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=12&pause=15000&color=A1A1AA&center=true&vCenter=true&width=800&height=30&lines=CURIOSITY+%C2%B7+LOGIC+%C2%B7+EXPLORATION"/>
 </p>
 
 <br>
