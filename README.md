@@ -1,6 +1,7 @@
+
 <div align="center">
 
-<img width="100%" src="./banner.gif" alt="Banner"/>
+<img width="100%" src="https://raw.githubusercontent.com/MadeInHeaven9/MadeInHeaven9/main/banner.gif" alt="Banner"/>
 
 <br><br>
 
@@ -30,7 +31,9 @@
 
 </div>
 
-<br>
+<br><br>
+
+<img align="right" width="310" src="https://raw.githubusercontent.com/MadeInHeaven9/MadeInHeaven9/main/portrait.gif" alt="Portrait"/>
 
 ### 01 / ABOUT
 
@@ -51,6 +54,8 @@ exploring the deeper layers of software engineering.
 <br>
 
 *There is beauty in complexity.*
+
+<br clear="right"/>
 
 <br><br>
 
@@ -192,7 +197,7 @@ and software deployment workflows.
 
 <br><br>
 
-<img width="650" src="./footer.gif" alt="Footer"/>
+<img width="650" src="https://raw.githubusercontent.com/MadeInHeaven9/MadeInHeaven9/main/footer.gif" alt="Footer"/>
 
 <br><br>
 
