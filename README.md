@@ -196,14 +196,6 @@ and software deployment workflows.
 
 <br>
 
-<h3 align="center">04 / DIGITAL FOOTPRINT</h3>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MadeInHeaven9&bg_color=0d1117&color=71717a&line=a1a1aa&point=d4d4d4&area=true&area_color=272727&hide_border=true&hide_title=true" width="100%"/>
-</p>
-
-<br>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:080808,50:71717a,100:080808" width="100%"/>
 
 <br>
