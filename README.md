@@ -143,48 +143,40 @@ and software deployment workflows.
 
 <br>
 
-<table align="center" width="100%">
+<div align="center">
+
+<table width="100%">
 <tr>
 <td width="50%" valign="top" align="center">
-
 <h3 align="center">LANGUAGE &amp; BACKEND</h3>
-
 <img src="https://img.shields.io/badge/JAVA-111111?style=for-the-badge&logo=openjdk&logoColor=D4D4D4"/>
 <img src="https://img.shields.io/badge/SPRING-111111?style=for-the-badge&logo=spring&logoColor=D4D4D4"/>
 <img src="https://img.shields.io/badge/MAVEN-111111?style=for-the-badge&logo=apachemaven&logoColor=D4D4D4"/>
-
 </td>
 <td width="50%" valign="top" align="center">
-
 <h3 align="center">DATABASE SYSTEMS</h3>
-
 <img src="https://img.shields.io/badge/POSTGRESQL-181818?style=for-the-badge&logo=postgresql&logoColor=D4D4D4"/>
 <img src="https://img.shields.io/badge/MYSQL-181818?style=for-the-badge&logo=mysql&logoColor=D4D4D4"/>
 <img src="https://img.shields.io/badge/SQLITE-181818?style=for-the-badge&logo=sqlite&logoColor=D4D4D4"/>
-
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top" align="center">
-
 <h3 align="center">INFRASTRUCTURE</h3>
-
 <img src="https://img.shields.io/badge/DOCKER-111111?style=for-the-badge&logo=docker&logoColor=D4D4D4"/>
 <img src="https://img.shields.io/badge/LINUX-111111?style=for-the-badge&logo=linux&logoColor=D4D4D4"/>
-
 </td>
 <td width="50%" valign="top" align="center">
-
 <h3 align="center">DEVELOPMENT TOOLS</h3>
-
 <img src="https://img.shields.io/badge/GIT-181818?style=for-the-badge&logo=git&logoColor=D4D4D4"/>
 <img src="https://img.shields.io/badge/GITHUB-181818?style=for-the-badge&logo=github&logoColor=D4D4D4"/>
 <img src="https://img.shields.io/badge/INTELLIJ_IDEA-181818?style=for-the-badge&logo=intellijidea&logoColor=D4D4D4"/>
 <img src="https://img.shields.io/badge/POSTMAN-181818?style=for-the-badge&logo=postman&logoColor=D4D4D4"/>
-
 </td>
 </tr>
 </table>
+
+</div>
 
 <br>
 
@@ -193,6 +185,14 @@ and software deployment workflows.
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:080808,50:71717a,100:080808" width="100%"/>
+
+<br>
+
+<h3 align="center">04 / DIGITAL FOOTPRINT</h3>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MadeInHeaven9&bg_color=0d1117&color=71717a&line=a1a1aa&point=d4d4d4&area=true&area_color=272727&hide_border=true&hide_title=true" width="100%"/>
+</p>
 
 <br>
 
