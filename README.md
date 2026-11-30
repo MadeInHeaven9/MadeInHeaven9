@@ -112,25 +112,6 @@ secure communication and application protection.
 
 </div>
 
-<h4>BACKEND ENGINEERING</h4>
-
-Java applications, server-side logic, REST APIs  
-and backend system architecture.
-
-<h4>DATABASE SYSTEMS</h4>
-
-Relational databases, data modelling,  
-query optimisation and persistent storage.
-
-<h4>INFRASTRUCTURE</h4>
-
-Containerisation, Linux environments  
-and software deployment workflows.
-
-<br>
-
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:080808,50:71717a,100:080808" width="100%"/>
 
 <br>
