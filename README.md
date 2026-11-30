@@ -1,163 +1,146 @@
-
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/MadeInHeaven9/MadeInHeaven9/main/banner.gif" alt="Banner"/>
-
-<br><br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=45&duration=3500&pause=100000&color=D4D4D4&center=true&vCenter=true&width=900&height=90&lines=D+A+V+I+D"/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:080808,50:71717a,100:080808" width="100%"/>
+<p align="center">
+  <img src="./banner.gif" width="100%" alt="Banner"/>
+</p>
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=13&pause=15000&color=A1A1AA&center=true&vCenter=true&width=800&height=35&lines=JAVA+BACKEND+DEVELOPER"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=45&duration=3500&pause=100000&color=D4D4D4&center=true&vCenter=true&width=900&height=90&lines=D+A+V+I+D" alt="DAVID"/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:080808,50:71717a,100:080808" width="100%"/>
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=MadeInHeaven9&color=272727&style=flat-square&label=VISITORS"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=14&pause=15000&color=A1A1AA&center=true&vCenter=true&width=800&height=35&lines=JAVA+BACKEND+DEVELOPER"/>
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=MadeInHeaven9&color=181818&style=flat-square&label=VISITORS"/>
 
 <a href="https://github.com/MadeInHeaven9">
-<img src="https://img.shields.io/badge/GITHUB-111111?style=flat-square&logo=github&logoColor=A1A1AA"/>
+  <img src="https://img.shields.io/badge/GITHUB-111111?style=flat-square&logo=github&logoColor=A1A1AA"/>
 </a>
 
 <br><br>
 
-<code>BACKEND</code> · <code>ARCHITECTURE</code> · <code>INFRASTRUCTURE</code>
+<code>BACKEND</code> &nbsp;·&nbsp; <code>ARCHITECTURE</code> &nbsp;·&nbsp; <code>INFRASTRUCTURE</code>
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:080808,50:71717a,100:080808" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:080808,50:71717a,100:080808" width="100%"/>
 
 </div>
 
-<br><br>
+<br>
 
-<img align="right" width="310" src="https://raw.githubusercontent.com/MadeInHeaven9/MadeInHeaven9/main/portrait.gif" alt="Portrait"/>
+<h3 align="center">01 / ABOUT</h3>
 
-### 01 / ABOUT
+<div align="center">
 
 **Java Backend Developer**
 
 Based in Tbilisi, Georgia.
 
-Focused on backend development, database systems
+Focused on backend engineering, relational databases  
 and software architecture.
 
-Building reliable systems while continuously
-exploring the deeper layers of software engineering.
+Building reliable systems and continuously exploring  
+the deeper layers of software development.
 
 <br>
 
-`JAVA` · `SPRING` · `SQL` · `DOCKER`
-
-<br>
-
-*There is beauty in complexity.*
-
-<br clear="right"/>
+<code>JAVA</code> &nbsp;·&nbsp; <code>SPRING</code> &nbsp;·&nbsp; <code>SQL</code>
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:080808,50:71717a,100:080808" width="100%"/>
+<i>There is beauty in complexity.</i>
+
+<br><br>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:080808,50:71717a,100:080808" width="100%"/>
+
+<br>
+
+<h3 align="center">02 / TECHNICAL INTERESTS</h3>
 
 <div align="center">
 
-<br>
-
-<h3>02 / TECHNICAL INTERESTS</h3>
-
-<code>DESIGN</code> · <code>DEVELOPMENT</code> · <code>DEPLOYMENT</code>
+<code>DESIGN</code> &nbsp;·&nbsp; <code>DEVELOPMENT</code> &nbsp;·&nbsp; <code>DEPLOYMENT</code>
 
 <br><br>
 
-### Backend Engineering
+<h4>BACKEND ENGINEERING</h4>
 
-Java-based applications, server-side logic,
-REST APIs and scalable backend systems.
+Java applications, server-side logic, REST APIs  
+and backend system architecture.
 
-### Database Systems
+<h4>DATABASE SYSTEMS</h4>
 
-Relational databases, data modelling,
+Relational databases, data modelling,  
 query optimisation and persistent storage.
 
-### Infrastructure
+<h4>INFRASTRUCTURE</h4>
 
-Containerisation, Linux environments
+Containerisation, Linux environments  
 and software deployment workflows.
 
 <br>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:080808,50:71717a,100:080808" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:080808,50:71717a,100:080808" width="100%"/>
 
 <br>
 
-<div align="center">
+<h3 align="center">03 / TECHNOLOGY &amp; TOOLING</h3>
 
-<h3>03 / TECHNOLOGY & TOOLING</h3>
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=12&pause=15000&color=71717A&center=true&vCenter=true&width=800&height=30&lines=CODE+%C2%B7+SYSTEMS+%C2%B7+STRUCTURE"/>
-
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=12&pause=15000&color=A1A1AA&center=true&vCenter=true&width=800&height=30&lines=CODE+%C2%B7+SYSTEMS+%C2%B7+STRUCTURE"/>
+</p>
 
 <br>
 
-<table width="100%">
+<table align="center" width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-<div align="center">
-
-<h3>LANGUAGE & BACKEND</h3>
+<h3 align="center">LANGUAGE &amp; BACKEND</h3>
 
 <img src="https://img.shields.io/badge/JAVA-111111?style=for-the-badge&logo=openjdk&logoColor=D4D4D4"/>
 <img src="https://img.shields.io/badge/SPRING-111111?style=for-the-badge&logo=spring&logoColor=D4D4D4"/>
 <img src="https://img.shields.io/badge/MAVEN-111111?style=for-the-badge&logo=apachemaven&logoColor=D4D4D4"/>
 
-</div>
-
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-<div align="center">
-
-<h3>DATABASE SYSTEMS</h3>
+<h3 align="center">DATABASE SYSTEMS</h3>
 
 <img src="https://img.shields.io/badge/POSTGRESQL-181818?style=for-the-badge&logo=postgresql&logoColor=D4D4D4"/>
 <img src="https://img.shields.io/badge/MYSQL-181818?style=for-the-badge&logo=mysql&logoColor=D4D4D4"/>
 <img src="https://img.shields.io/badge/SQLITE-181818?style=for-the-badge&logo=sqlite&logoColor=D4D4D4"/>
 
-</div>
-
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-<div align="center">
-
-<h3>INFRASTRUCTURE</h3>
+<h3 align="center">INFRASTRUCTURE</h3>
 
 <img src="https://img.shields.io/badge/DOCKER-111111?style=for-the-badge&logo=docker&logoColor=D4D4D4"/>
 <img src="https://img.shields.io/badge/LINUX-111111?style=for-the-badge&logo=linux&logoColor=D4D4D4"/>
 
-</div>
-
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-<div align="center">
-
-<h3>DEVELOPMENT TOOLS</h3>
+<h3 align="center">DEVELOPMENT TOOLS</h3>
 
 <img src="https://img.shields.io/badge/GIT-181818?style=for-the-badge&logo=git&logoColor=D4D4D4"/>
 <img src="https://img.shields.io/badge/GITHUB-181818?style=for-the-badge&logo=github&logoColor=D4D4D4"/>
 <img src="https://img.shields.io/badge/INTELLIJ_IDEA-181818?style=for-the-badge&logo=intellijidea&logoColor=D4D4D4"/>
 <img src="https://img.shields.io/badge/POSTMAN-181818?style=for-the-badge&logo=postman&logoColor=D4D4D4"/>
-
-</div>
 
 </td>
 </tr>
@@ -165,47 +148,37 @@ and software deployment workflows.
 
 <br>
 
-<div align="center">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=12&pause=15000&color=71717A&center=true&vCenter=true&width=800&height=35&lines=ORDER+WITHIN+CHAOS"/>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=12&pause=15000&color=71717A&center=true&vCenter=true&width=800&height=35&lines=ORDER+WITHIN+CHAOS"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:080808,50:71717a,100:080808" width="100%"/>
-
-<br><br>
-
-<div align="center">
-
-<h3>04 / DIGITAL FOOTPRINT</h3>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:080808,50:71717a,100:080808" width="100%"/>
 
 <br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MadeInHeaven9&bg_color=0d1117&color=71717a&line=a1a1aa&point=d4d4d4&area=true&area_color=272727&hide_border=true&hide_title=true" width="100%"/>
+<h3 align="center">04 / DIGITAL FOOTPRINT</h3>
 
-<br><br>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MadeInHeaven9&bg_color=0d1117&color=71717a&line=a1a1aa&point=d4d4d4&area=true&area_color=272727&hide_border=true&hide_title=true" width="100%"/>
+</p>
 
-</div>
+<br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:080808,50:71717a,100:080808" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:080808,50:71717a,100:080808" width="100%"/>
 
-<br><br>
+<br>
 
 <div align="center">
+
+<sub>静 寂</sub>
+
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=18&duration=3000&pause=2000&color=71717A&center=true&vCenter=true&width=500&lines=1000+-+7;993+-+7;986+-+7;979+-+7;972+-+7"/>
+
+<br>
 
 <i>In the depths of darkness, clarity emerges.</i>
-
-<br><br>
-
-<img width="650" src="https://raw.githubusercontent.com/MadeInHeaven9/MadeInHeaven9/main/footer.gif" alt="Footer"/>
-
-<br><br>
-
-<sub>静寂</sub>
-
-<br>
-
-<sub>1 0 0 0 — 7</sub>
 
 <br><br>
 
