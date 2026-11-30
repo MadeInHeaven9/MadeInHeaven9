@@ -1,8 +1,6 @@
 <div align="center">
 
-<p align="center">
-  <img src="./banner.gif" width="100%" alt="Banner"/>
-</p>
+<img src="https://raw.githubusercontent.com/MadeInHeaven9/MadeInHeaven9/refs/heads/main/banner.gif" width="100%" alt="Banner"/>
 
 <br>
 
