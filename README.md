@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="./assets/banner.gif" alt="Banner"/>
+<img width="100%" src="./banner.gif" alt="Banner"/>
 
 <br><br>
 
@@ -15,9 +15,9 @@
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=272727&style=flat-square&label=VISITORS"/>
+<img src="https://komarev.com/ghpvc/?username=MadeInHeaven9&color=272727&style=flat-square&label=VISITORS"/>
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/MadeInHeaven9">
 <img src="https://img.shields.io/badge/GITHUB-111111?style=flat-square&logo=github&logoColor=A1A1AA"/>
 </a>
 
@@ -31,9 +31,7 @@
 
 </div>
 
-<br><br>
-
-<img align="right" width="310" src="./assets/portrait.gif"/>
+<br>
 
 ### 01 / ABOUT
 
@@ -54,8 +52,6 @@ exploring the deeper layers of software engineering.
 <br>
 
 *There is beauty in complexity.*
-
-<br clear="right"/>
 
 <br><br>
 
@@ -113,9 +109,7 @@ and software deployment workflows.
 <h3>LANGUAGE & BACKEND</h3>
 
 <img src="https://img.shields.io/badge/JAVA-111111?style=for-the-badge&logo=openjdk&logoColor=D4D4D4"/>
-
 <img src="https://img.shields.io/badge/SPRING-111111?style=for-the-badge&logo=spring&logoColor=D4D4D4"/>
-
 <img src="https://img.shields.io/badge/MAVEN-111111?style=for-the-badge&logo=apachemaven&logoColor=D4D4D4"/>
 
 </div>
@@ -128,9 +122,7 @@ and software deployment workflows.
 <h3>DATABASE SYSTEMS</h3>
 
 <img src="https://img.shields.io/badge/POSTGRESQL-181818?style=for-the-badge&logo=postgresql&logoColor=D4D4D4"/>
-
 <img src="https://img.shields.io/badge/MYSQL-181818?style=for-the-badge&logo=mysql&logoColor=D4D4D4"/>
-
 <img src="https://img.shields.io/badge/SQLITE-181818?style=for-the-badge&logo=sqlite&logoColor=D4D4D4"/>
 
 </div>
@@ -145,7 +137,6 @@ and software deployment workflows.
 <h3>INFRASTRUCTURE</h3>
 
 <img src="https://img.shields.io/badge/DOCKER-111111?style=for-the-badge&logo=docker&logoColor=D4D4D4"/>
-
 <img src="https://img.shields.io/badge/LINUX-111111?style=for-the-badge&logo=linux&logoColor=D4D4D4"/>
 
 </div>
@@ -158,11 +149,8 @@ and software deployment workflows.
 <h3>DEVELOPMENT TOOLS</h3>
 
 <img src="https://img.shields.io/badge/GIT-181818?style=for-the-badge&logo=git&logoColor=D4D4D4"/>
-
 <img src="https://img.shields.io/badge/GITHUB-181818?style=for-the-badge&logo=github&logoColor=D4D4D4"/>
-
 <img src="https://img.shields.io/badge/INTELLIJ_IDEA-181818?style=for-the-badge&logo=intellijidea&logoColor=D4D4D4"/>
-
 <img src="https://img.shields.io/badge/POSTMAN-181818?style=for-the-badge&logo=postman&logoColor=D4D4D4"/>
 
 </div>
@@ -189,7 +177,7 @@ and software deployment workflows.
 
 <br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0d1117&color=71717a&line=a1a1aa&point=d4d4d4&area=true&area_color=272727&hide_border=true&hide_title=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MadeInHeaven9&bg_color=0d1117&color=71717a&line=a1a1aa&point=d4d4d4&area=true&area_color=272727&hide_border=true&hide_title=true" width="100%"/>
 
 <br><br>
 
@@ -205,7 +193,7 @@ and software deployment workflows.
 
 <br><br>
 
-<img width="650" src="./assets/footer.gif"/>
+<img width="650" src="./footer.gif" alt="Footer"/>
 
 <br><br>
 
@@ -218,4 +206,3 @@ and software deployment workflows.
 <br><br>
 
 </div>
-
